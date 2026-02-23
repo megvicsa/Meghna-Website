@@ -8,178 +8,198 @@
   background: var(--bg-deep);
 }
 
-/* Radial glow behind content */
-.hero::before {
-  content: '';
-  position: absolute;
-  top: 30%;
-  left: 50%;
-  width: 800px;
-  height: 600px;
-  transform: translate(-50%, -50%);
-  background: radial-gradient(ellipse, rgba(245, 158, 11, 0.08) 0%, rgba(239, 68, 68, 0.04) 40%, transparent 70%);
-  pointer-events: none;
-  z-index: 1;
-}
-
-.hero-canvas {
-  position: absolute;
-  top: 0;
-  left: 0;
+.hero-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4rem;
+  max-width: 1100px;
   width: 100%;
-  height: 100%;
-  z-index: 1;
+  padding: 2rem 2.5rem;
 }
 
-.hero-content {
-  position: relative;
-  z-index: 2;
-  text-align: center;
-  padding: 2rem;
-  max-width: 850px;
+.hero-text {
+  flex: 1;
+  max-width: 560px;
 }
 
 .hero-greeting {
   font-family: var(--font-body);
-  font-weight: 500;
-  font-size: 0.9rem;
-  color: var(--accent-1);
-  letter-spacing: 3px;
-  text-transform: uppercase;
-  margin-bottom: 1.25rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.75rem;
-}
-
-.hero-greeting::before,
-.hero-greeting::after {
-  content: '';
-  width: 30px;
-  height: 1px;
-  background: var(--accent-gradient);
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: var(--text-secondary);
+  margin-bottom: 0.75rem;
 }
 
 .hero-name {
   font-family: var(--font-display);
-  font-weight: 800;
-  font-size: clamp(3rem, 7vw, 5.5rem);
-  letter-spacing: -3px;
-  line-height: 1.05;
-  margin-bottom: 1.5rem;
-  background: linear-gradient(135deg, #ffffff 0%, #d4d4d8 40%, var(--accent-1) 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-.hero-tagline {
-  font-family: var(--font-body);
-  font-weight: 300;
-  font-size: clamp(1.05rem, 2vw, 1.3rem);
-  color: var(--text-secondary);
-  margin-bottom: 3rem;
-  letter-spacing: 0.3px;
-  line-height: 1.6;
-}
-
-.hero-tagline span {
+  font-weight: 400;
+  font-size: clamp(2.8rem, 5.5vw, 4.2rem);
+  letter-spacing: -0.5px;
+  line-height: 1.1;
+  margin-bottom: 1rem;
   color: var(--text-primary);
-  font-weight: 500;
 }
 
-.hero-buttons {
+.hero-name-accent {
+  color: var(--accent-1);
+}
+
+.hero-role {
+  font-family: var(--font-body);
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+}
+
+.hero-description {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  margin-bottom: 2.5rem;
+  line-height: 1.75;
+  max-width: 480px;
+}
+
+/* ── Pill buttons ── */
+.hero-actions {
   display: flex;
-  gap: 1.25rem;
-  justify-content: center;
-  margin-bottom: 3rem;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
   flex-wrap: wrap;
 }
 
-.btn-primary {
+.btn-pill {
   font-family: var(--font-body);
   font-weight: 600;
-  font-size: 0.9rem;
-  padding: 0.9rem 2.25rem;
-  border-radius: 10px;
-  border: none;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  padding: 0.9rem 2rem;
+  border-radius: 50px;
+  border: 1px solid var(--accent-1);
   cursor: pointer;
-  background: var(--accent-gradient);
-  color: #0f0f0f;
-  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
-  box-shadow: 0 4px 20px rgba(245, 158, 11, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.2);
-  letter-spacing: 0.3px;
-}
-
-.btn-primary:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 8px 35px rgba(245, 158, 11, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.2);
-}
-
-.btn-secondary {
-  font-family: var(--font-body);
-  font-weight: 600;
-  font-size: 0.9rem;
-  padding: 0.9rem 2.25rem;
-  border-radius: 10px;
-  border: 1px solid var(--border-hover);
-  cursor: pointer;
-  background: rgba(255, 255, 255, 0.03);
-  color: var(--text-secondary);
-  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
-  letter-spacing: 0.3px;
-}
-
-.btn-secondary:hover {
-  transform: translateY(-3px);
-  border-color: var(--accent-1);
+  background: transparent;
   color: var(--accent-1);
-  box-shadow: 0 4px 20px rgba(245, 158, 11, 0.1);
-  background: rgba(245, 158, 11, 0.05);
+  transition: all 0.4s ease;
 }
 
+.btn-pill:hover {
+  background: var(--accent-1);
+  color: var(--bg-deep);
+}
+
+/* ── Social circles ── */
 .hero-socials {
   display: flex;
-  gap: 1.5rem;
-  justify-content: center;
+  gap: 0.75rem;
   align-items: center;
 }
 
-.hero-socials a {
-  color: var(--text-muted);
-  font-size: 0.82rem;
-  font-family: var(--font-body);
-  font-weight: 500;
-  text-decoration: none;
-  transition: all 0.3s ease;
-  letter-spacing: 0.5px;
-}
-
-.hero-socials a:hover {
-  color: var(--accent-1);
-}
-
-.social-dot {
-  width: 3px;
-  height: 3px;
+.social-circle {
+  width: 38px;
+  height: 38px;
   border-radius: 50%;
-  background: var(--text-muted);
+  border: 1px solid var(--accent-1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent-1);
+  text-decoration: none;
+  transition: all 0.4s ease;
 }
 
-@media (max-width: 768px) {
-  .hero-content {
-    padding: 1.5rem;
+.social-circle:hover {
+  background: var(--accent-1);
+  color: var(--bg-deep);
+}
+
+/* ── Hero photo with spiral ring ── */
+.hero-photo-wrapper {
+  flex-shrink: 0;
+  position: relative;
+  width: 320px;
+  height: 320px;
+}
+
+.hero-photo-ring {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.hero-photo {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  width: 292px;
+  height: 292px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+/* ── Responsive ── */
+@media (max-width: 968px) {
+  .hero-inner {
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 2.5rem;
+    padding: 6rem 1.5rem 3rem;
   }
 
-  .hero-buttons {
+  .hero-text {
+    max-width: 100%;
+    display: flex;
     flex-direction: column;
     align-items: center;
   }
 
-  .btn-primary,
-  .btn-secondary {
+  .hero-description {
+    max-width: 100%;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .hero-socials {
+    justify-content: center;
+  }
+
+  .hero-photo-wrapper {
+    width: 260px;
+    height: 260px;
+  }
+
+  .hero-photo {
+    top: 12px;
+    left: 12px;
+    width: 236px;
+    height: 236px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn-pill {
     width: 100%;
     max-width: 260px;
+    text-align: center;
   }
 }

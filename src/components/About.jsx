@@ -23,7 +23,7 @@ export default function About() {
     >
       <motion.div initial="hidden" animate="visible" variants={fadeUp}>
         <p className="section-label">About</p>
-        <h2 className="section-title">A bit about me</h2>
+        <h2 className="section-title">About me</h2>
       </motion.div>
 
       <div className="about-grid">
@@ -34,39 +34,32 @@ export default function About() {
           variants={fadeUp}
         >
           <p>
-            I'm a{' '}
-            <span className="highlight">product-minded technologist</span> who
-            enjoys working at the intersection of{' '}
-            <span className="highlight">data, systems, AI, and real-world impact</span>.
+            I'm a product-minded technologist who enjoys working at
+            the intersection of data, systems, AI, and real-world impact.
           </p>
           <p>
             I studied Computer Science at Purdue and have worked across
-            enterprise platforms, data integrations, and early-stage products 
-            partnering closely with engineers, stakeholders, and end users to
-            turn complex problems into practical solutions. Through roles
-            spanning{' '}
-            <span className="highlight">EDI platforms</span>,{' '}
-            <span className="highlight">cloud-based data pipelines</span>, and{' '}
-            <span className="highlight">product projects</span>, I've learned
-            how technology actually behaves in production, and how important it
-            is to design systems that are reliable, usable, and grounded in real
-            user needs.
+            enterprise platforms, data integrations, and early-stage products, partnering
+            closely with engineers, stakeholders, and end users to turn complex
+            problems into practical solutions. Through roles spanning EDI platforms,
+            cloud-based data pipelines, and product projects, I've learned how
+            technology actually behaves in production, and how important it is to
+            design systems that are reliable, usable, and grounded in real user needs.
           </p>
           <p>
-            What I enjoy most is connecting the dots: understanding a problem
+            What I enjoy most is connecting the dots, understanding a problem
             deeply, using data and experimentation to explore options, and
             helping shape product decisions that move teams forward. I'm
-            particularly interested in how{' '}
-            <span className="highlight">AI and machine learning</span> can be
-            applied thoughtfully within products not just as features, but as
+            particularly interested in how AI and machine learning can be
+            applied thoughtfully within products, not just as features, but as
             tools to improve decision-making, automation, and user experience in
             meaningful ways.
           </p>
           <p>
-            Outside of work, I enjoy building side projects, experimenting with{' '}
-            <span className="highlight">AI-driven workflows</span> and product
-            ideas, and staying curious about how emerging technologies can be
-            used responsibly to create better, more human-centered products.
+            Outside of work, I enjoy building side projects, experimenting with
+            AI-driven workflows and product ideas, and staying curious about how
+            emerging technologies can be used responsibly to create better,
+            more human-centered products.
           </p>
         </motion.div>
 

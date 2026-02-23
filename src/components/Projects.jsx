@@ -235,7 +235,7 @@ export default function Projects() {
           transition={{ duration: 0.7 }}
         >
           <p className="section-label">Projects</p>
-          <h2 className="section-title">Things I've built</h2>
+          <h2 className="section-title">Selected work</h2>
         </motion.div>
 
         <div className="projects-grid">

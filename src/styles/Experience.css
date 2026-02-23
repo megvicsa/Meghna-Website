@@ -47,13 +47,13 @@
   border-radius: 50%;
   transform: translateX(-50%);
   border: 3px solid var(--bg-deep);
-  box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.3), 0 0 15px rgba(245, 158, 11, 0.2);
+  box-shadow: 0 0 0 2px rgba(201, 160, 78, 0.3), 0 0 15px rgba(201, 160, 78, 0.2);
   z-index: 2;
   transition: all 0.4s ease;
 }
 
 .timeline-item:hover .timeline-dot {
-  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.5), 0 0 25px rgba(245, 158, 11, 0.4);
+  box-shadow: 0 0 0 3px rgba(201, 160, 78, 0.5), 0 0 25px rgba(201, 160, 78, 0.4);
   transform: translateX(-50%) scale(1.3);
 }
 
@@ -90,18 +90,18 @@
   right: -40px;
   width: 100px;
   height: 100px;
-  background: radial-gradient(circle, rgba(245, 158, 11, 0.08), transparent 70%);
+  background: radial-gradient(circle, rgba(201, 160, 78, 0.08), transparent 70%);
   opacity: 0;
   transition: opacity 0.4s ease;
   pointer-events: none;
 }
 
 .timeline-card:hover {
-  border-color: rgba(245, 158, 11, 0.35);
+  border-color: rgba(201, 160, 78, 0.35);
   box-shadow:
     0 14px 44px rgba(0, 0, 0, 0.35),
-    0 0 40px rgba(245, 158, 11, 0.08),
-    0 0 80px rgba(245, 158, 11, 0.05);
+    0 0 40px rgba(201, 160, 78, 0.08),
+    0 0 80px rgba(201, 160, 78, 0.05);
   background: var(--bg-card-hover);
   transform: translateY(-5px);
 }
@@ -115,13 +115,10 @@
 }
 
 .timeline-date {
-  font-family: var(--font-body);
+  font-family: var(--font-mono);
   font-size: 0.72rem;
-  font-weight: 600;
-  background: var(--accent-gradient);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  font-weight: 400;
+  color: var(--accent-1);
   text-transform: uppercase;
   letter-spacing: 1.5px;
   margin-bottom: 0.5rem;

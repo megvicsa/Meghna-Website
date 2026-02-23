@@ -5,21 +5,22 @@
 }
 
 :root {
-  --bg-deep: #08090e;
-  --bg-surface: #0f1118;
-  --bg-card: #151720;
-  --bg-card-hover: #1a1c2a;
+  --bg-deep: #0a0a0f;
+  --bg-surface: #101016;
+  --bg-card: #16161e;
+  --bg-card-hover: #1c1c28;
   --border: rgba(255, 255, 255, 0.06);
-  --border-hover: rgba(255, 255, 255, 0.12);
-  --text-primary: #e8eaf0;
-  --text-secondary: #8b8fa3;
-  --text-muted: #5a5e72;
-  --accent-1: #f59e0b;
-  --accent-2: #ef4444;
-  --accent-gradient: linear-gradient(135deg, #f59e0b, #ef4444);
-  --accent-glow: rgba(245, 158, 11, 0.15);
-  --font-display: 'Bricolage Grotesque', sans-serif;
-  --font-body: 'Outfit', sans-serif;
+  --border-hover: rgba(255, 255, 255, 0.13);
+  --text-primary: #e8e8ec;
+  --text-secondary: #9191a3;
+  --text-muted: #5a5a6a;
+  --accent-1: #c9a04e;
+  --accent-2: #e2c97d;
+  --accent-gradient: linear-gradient(135deg, #c9a04e, #e2c97d);
+  --accent-glow: rgba(201, 160, 78, 0.12);
+  --font-display: 'Instrument Serif', Georgia, serif;
+  --font-body: 'Manrope', system-ui, sans-serif;
+  --font-mono: 'DM Mono', 'Courier New', monospace;
 
   font-family: var(--font-body);
   line-height: 1.5;
@@ -45,7 +46,7 @@ body::after {
   inset: 0;
   z-index: 9999;
   pointer-events: none;
-  opacity: 0.025;
+  opacity: 0.035;
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   background-repeat: repeat;
   background-size: 128px;
@@ -82,25 +83,22 @@ img {
 
 /* Shared section heading styles */
 .section-label {
-  font-family: var(--font-body);
-  font-weight: 600;
-  font-size: 0.75rem;
+  font-family: var(--font-mono);
+  font-weight: 400;
+  font-size: 0.72rem;
   text-transform: uppercase;
-  letter-spacing: 4px;
-  background: var(--accent-gradient);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  letter-spacing: 2.5px;
+  color: var(--accent-1);
   margin-bottom: 0.75rem;
   display: inline-block;
 }
 
 .section-title {
   font-family: var(--font-display);
-  font-weight: 800;
-  font-size: clamp(2.2rem, 5vw, 3.2rem);
+  font-weight: 400;
+  font-size: clamp(2.4rem, 5vw, 3.5rem);
   color: var(--text-primary);
-  letter-spacing: -1.5px;
+  letter-spacing: -0.5px;
   line-height: 1.15;
   margin-bottom: 3.5rem;
 }

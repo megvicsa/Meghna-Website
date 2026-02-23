@@ -327,7 +327,7 @@ export default function Resume() {
         transition={{ duration: 0.7 }}
       >
         <p className="section-label">Resume</p>
-        <h2 className="section-title">My background at a glance</h2>
+        <h2 className="section-title">Background</h2>
       </motion.div>
 
       <div className="resume-tabs">

@@ -37,7 +37,7 @@
 
 .resume-tab:hover {
   color: var(--text-primary);
-  background: rgba(245, 158, 11, 0.08);
+  background: rgba(201, 160, 78, 0.08);
 }
 
 .resume-tab.active {
@@ -50,9 +50,9 @@
   bottom: 0;
   left: 0.5rem;
   right: 0.5rem;
-  height: 2px;
-  background: var(--accent-gradient);
-  border-radius: 2px;
+  height: 1px;
+  background: var(--accent-1);
+  border-radius: 1px;
 }
 
 /* ── Content area ── */
@@ -75,13 +75,10 @@
   align-items: center;
   gap: 0.4rem;
   margin-top: 0.75rem;
-  font-family: var(--font-body);
-  font-size: 0.78rem;
-  font-weight: 600;
-  background: var(--accent-gradient);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 400;
+  color: var(--accent-1);
   letter-spacing: 0.5px;
   text-transform: uppercase;
 }
@@ -129,12 +126,12 @@
 }
 
 .coursework-tag:hover {
-  border-color: rgba(245, 158, 11, 0.4);
-  background: rgba(245, 158, 11, 0.12);
+  border-color: rgba(201, 160, 78, 0.4);
+  background: rgba(201, 160, 78, 0.12);
   color: var(--text-primary);
   box-shadow:
-    0 2px 12px rgba(245, 158, 11, 0.15),
-    0 0 24px rgba(245, 158, 11, 0.08);
+    0 2px 12px rgba(201, 160, 78, 0.15),
+    0 0 24px rgba(201, 160, 78, 0.08);
   transform: translateY(-1px);
 }
 

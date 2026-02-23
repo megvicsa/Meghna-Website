@@ -30,7 +30,7 @@
   font-family: var(--font-body);
   font-size: 0.95rem;
   padding: 0.9rem 1.1rem;
-  border-radius: 10px;
+  border-radius: 12px;
   border: 1px solid var(--border);
   background: var(--bg-card);
   color: var(--text-primary);
@@ -46,7 +46,7 @@
 .form-group input:focus,
 .form-group textarea:focus {
   border-color: var(--accent-1);
-  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.08), 0 0 20px rgba(245, 158, 11, 0.05);
+  box-shadow: 0 0 0 3px rgba(201, 160, 78, 0.08), 0 0 20px rgba(201, 160, 78, 0.05);
   background: var(--bg-card-hover);
 }
 
@@ -58,22 +58,22 @@
 .form-submit {
   font-family: var(--font-body);
   font-weight: 600;
-  font-size: 0.9rem;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
   padding: 0.9rem 2.25rem;
-  border-radius: 10px;
-  border: none;
+  border-radius: 50px;
+  border: 1px solid var(--accent-1);
   cursor: pointer;
-  background: var(--accent-gradient);
-  color: #0f0f0f;
-  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
-  box-shadow: 0 4px 20px rgba(245, 158, 11, 0.25);
+  background: transparent;
+  color: var(--accent-1);
+  transition: all 0.4s ease;
   align-self: flex-start;
-  letter-spacing: 0.3px;
 }
 
 .form-submit:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 8px 35px rgba(245, 158, 11, 0.35);
+  background: var(--accent-1);
+  color: var(--bg-deep);
 }
 
 .contact-socials {

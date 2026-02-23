@@ -52,13 +52,13 @@
 }
 
 .skill-card:hover {
-  border-color: rgba(245, 158, 11, 0.35);
+  border-color: rgba(201, 160, 78, 0.35);
   background: var(--bg-card-hover);
   transform: translateY(-6px);
   box-shadow:
     0 20px 60px rgba(0, 0, 0, 0.35),
-    0 0 40px rgba(245, 158, 11, 0.08),
-    0 0 80px rgba(245, 158, 11, 0.05);
+    0 0 40px rgba(201, 160, 78, 0.08),
+    0 0 80px rgba(201, 160, 78, 0.05);
 }
 
 .skill-card:hover::before {
@@ -77,8 +77,8 @@
 }
 
 .skill-card-icon.technical {
-  background: rgba(245, 158, 11, 0.1);
-  border: 1px solid rgba(245, 158, 11, 0.15);
+  background: rgba(201, 160, 78, 0.1);
+  border: 1px solid rgba(201, 160, 78, 0.15);
 }
 
 .skill-card-icon.product {
@@ -118,8 +118,8 @@
 }
 
 .skill-card:hover .skill-tag {
-  border-color: rgba(245, 158, 11, 0.35);
-  background: rgba(245, 158, 11, 0.1);
+  border-color: rgba(201, 160, 78, 0.35);
+  background: rgba(201, 160, 78, 0.1);
   color: var(--text-primary);
 }
 

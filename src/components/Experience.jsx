@@ -83,7 +83,7 @@ export default function Experience() {
         transition={{ duration: 0.7 }}
       >
         <p className="section-label">Experience</p>
-        <h2 className="section-title">Where I've been</h2>
+        <h2 className="section-title">Experience</h2>
       </motion.div>
 
       <div className="timeline">
